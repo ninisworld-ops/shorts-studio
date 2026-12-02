@@ -60,8 +60,9 @@ Workflow:
    One scene per narration scene key; scene start = first line start − 0.15/0.2 s.
 2. Render one still per scene into a contact sheet and LOOK at it (Read the PNG). Fix framing: faces visible,
    nothing important under the top caption band (y≈250–450) or the bottom 300 px (Shorts UI).
-3. Title card for the first ~3 s (big, bright, 3–6 words) – this is the scroll-stopper.
-4. Render: `JOB=$JOB nohup python3 studio/render.py $JOB/scenes.py $JOB/video_silent.mp4 > $JOB/render.log &` and poll.
+3. Captions: clip every caption's end to (next caption start − 0.25 s) so fades never overlap two captions.
+4. Title card for the first ~3 s (big, bright, 3–6 words) – this is the scroll-stopper.
+5. Render: `JOB=$JOB nohup python3 studio/render.py $JOB/scenes.py $JOB/video_silent.mp4 > $JOB/render.log &` and poll.
 
 ## 4. Sound (≈5 min)
 Copy the closest audio template (`templates/audio_*.py`: piano_puppy = warm/kids, spooky, epic_fantasy, christmas)
@@ -113,8 +114,10 @@ rejects `videoThumbnailUrl`, retry without it (use `videoCoverMilliseconds` of t
  "mediaAltText": [], "shortener": false, "smartLinkData": {"ids": []}}
 ```
    (If madeForKids is true, comments are disabled by YouTube – leave firstCommentText empty.)
-3. Confirm with `getScheduledPosts`. The `media` branch must keep the file until it is published – do not
-   run another publish.py before 4:30 PM ET.
+3. Confirm with `getScheduledPosts`. Metricool copies the video into its own storage at scheduling time
+   (response `media` points to static.metricool.com), so the `media` branch can be overwritten by the next run.
+   Do NOT send videoThumbnailUrl/videoCoverMilliseconds unless the channel is verified for Short thumbnails
+   (otherwise Metricool rejects the whole request).
 4. Log: `python3 studio/publish.py --log '{"date":..., "title":..., "slug":..., "archetype":..., "characters":...,
    "setting":..., "style":..., "madeForKids":..., "plannerUrl":..., "verify":{...}}'`, commit
    `history/` + `$JOB/brief.md, script.json` copied to `jobs/<date>-<slug>/`, push to `main`.

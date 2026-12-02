@@ -1,0 +1,142 @@
+{
+ "voices": {
+  "N": "af_heart",
+  "P": "af_nova",
+  "G": "am_puck"
+ },
+ "fx": {
+  "P": "rubberband=pitch=1.25:formant=shifted:pitchq=quality",
+  "G": "rubberband=pitch=1.12:formant=shifted:pitchq=quality"
+ },
+ "max_total": 59.0,
+ "lines": [
+  {
+   "scene": "laugh",
+   "key": "laugh",
+   "speaker": "N",
+   "text": "Every penguin laughed at Pip.",
+   "speed": 0.893,
+   "gap": 0.45
+  },
+  {
+   "scene": "blocks",
+   "key": "blocks",
+   "speaker": "N",
+   "text": "While the others slid and played in the sunshine, tiny Pip carried snow blocks, one by one.",
+   "speed": 0.987,
+   "gap": 0.3
+  },
+  {
+   "scene": "tease",
+   "key": "tease",
+   "speaker": "G",
+   "text": "Why build walls on such a sunny day?",
+   "speed": 1.0,
+   "gap": 0.4
+  },
+  {
+   "scene": "smile",
+   "key": "smile",
+   "speaker": "N",
+   "text": "Pip just smiled, and kept building.",
+   "speed": 0.94,
+   "gap": 0.35
+  },
+  {
+   "scene": "grow",
+   "key": "grow",
+   "speaker": "N",
+   "text": "Day after day, his little snow house grew.",
+   "speed": 0.94,
+   "gap": 0.45
+  },
+  {
+   "scene": "giggle",
+   "key": "giggle",
+   "speaker": "N",
+   "text": "The others giggled even louder.",
+   "speed": 0.94,
+   "gap": 0.2
+  },
+  {
+   "scene": "giggle",
+   "key": "giggle_g",
+   "speaker": "G",
+   "text": "Silly Pip! Come and play!",
+   "speed": 1.0,
+   "gap": 0.4
+  },
+  {
+   "scene": "dark",
+   "key": "dark",
+   "speaker": "N",
+   "text": "Then one night, the sky turned dark.",
+   "speed": 0.865,
+   "gap": 0.3
+  },
+  {
+   "scene": "storm",
+   "key": "storm",
+   "speaker": "N",
+   "text": "A giant blizzard came roaring across the ice!",
+   "speed": 0.987,
+   "gap": 0.4
+  },
+  {
+   "scene": "shiver",
+   "key": "shiver",
+   "speaker": "N",
+   "text": "The other penguins shivered in the howling wind.",
+   "speed": 0.94,
+   "gap": 0.4
+  },
+  {
+   "scene": "door",
+   "key": "door",
+   "speaker": "N",
+   "text": "Suddenly, a little door opened.",
+   "speed": 0.893,
+   "gap": 0.25
+  },
+  {
+   "scene": "door",
+   "key": "door_p",
+   "speaker": "P",
+   "text": "Quick! There's room for everyone!",
+   "speed": 1.0,
+   "gap": 0.4
+  },
+  {
+   "scene": "inside",
+   "key": "inside",
+   "speaker": "N",
+   "text": "One by one, they squeezed inside, warm and safe, while the storm raged outside.",
+   "speed": 0.987,
+   "gap": 0.45
+  },
+  {
+   "scene": "huddle",
+   "key": "huddle",
+   "speaker": "N",
+   "text": "They huddled close, and for the first time, they were all friends.",
+   "speed": 0.94,
+   "gap": 0.4
+  },
+  {
+   "scene": "morning",
+   "key": "morning",
+   "speaker": "N",
+   "text": "The next morning, nobody laughed. They grabbed snow blocks, and built a whole village together.",
+   "speed": 0.987,
+   "gap": 0.45
+  },
+  {
+   "scene": "moral",
+   "key": "moral",
+   "speaker": "N",
+   "text": "Being prepared isn't silly. And sharing what you made turns a house into a home.",
+   "speed": 0.893,
+   "gap": 1.3
+  }
+ ]
+}

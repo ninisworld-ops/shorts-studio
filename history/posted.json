@@ -1,1 +1,21 @@
-[]
+[
+ {
+  "date": "2026-12-02",
+  "publish_et": "2026-12-02T16:00:00-05:00",
+  "title": "They Laughed at the Tiny Penguin… Until the Storm 😮",
+  "slug": "pip-igloo",
+  "archetype": "laughed-at then proven smart + kindness",
+  "characters": "tiny penguin Pip (blue knit hat), 3 teasing penguins",
+  "setting": "polar ice: sunny day, blizzard night, igloo interior, morning village",
+  "style": "storybook 2D with lighting",
+  "madeForKids": true,
+  "metricool_id": 451006485,
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8514617&openWithPostUuid=-6781789920534377916",
+  "verify": {
+   "word_match": 0.972,
+   "r2": 0.9927,
+   "lufs": -14.5,
+   "worst_margin_db": 6.5
+  }
+ }
+]

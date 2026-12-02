@@ -1,0 +1,126 @@
+{
+ "container": {
+  "video": {
+   "codec_name": "h264",
+   "codec_type": "video",
+   "width": 1080,
+   "height": 1920
+  },
+  "audio": "aac",
+  "duration": 52.62
+ },
+ "loudness": {
+  "lufs": -14.5,
+  "peak": -1.9
+ },
+ "narration": {
+  "word_match": 0.972,
+  "lines": [
+   {
+    "key": "laugh",
+    "speaker": "N",
+    "match": "5/5",
+    "heard": "Every penguin laughed at pip."
+   },
+   {
+    "key": "blocks",
+    "speaker": "N",
+    "match": "17/17",
+    "heard": "While the others slid and played in the sunshine, Tiny Pip carried snow blocks. One by one."
+   },
+   {
+    "key": "tease",
+    "speaker": "G",
+    "match": "8/8",
+    "heard": "Why build walls on such a sunny day?"
+   },
+   {
+    "key": "smile",
+    "speaker": "N",
+    "match": "6/6",
+    "heard": "Pip just smiled and kept building."
+   },
+   {
+    "key": "grow",
+    "speaker": "N",
+    "match": "6/8",
+    "heard": "Day after day, his little snowhouse grew."
+   },
+   {
+    "key": "giggle",
+    "speaker": "N",
+    "match": "4/5",
+    "heard": "The other's giggled even louder."
+   },
+   {
+    "key": "giggle_g",
+    "speaker": "G",
+    "match": "5/5",
+    "heard": "silly pip come and play."
+   },
+   {
+    "key": "dark",
+    "speaker": "N",
+    "match": "7/7",
+    "heard": "then one night the sky turned dark."
+   },
+   {
+    "key": "storm",
+    "speaker": "N",
+    "match": "7/8",
+    "heard": "A giant wizard came roaring across the ice."
+   },
+   {
+    "key": "shiver",
+    "speaker": "N",
+    "match": "8/8",
+    "heard": "the other penguins, shivered in the howling wind."
+   },
+   {
+    "key": "door",
+    "speaker": "N",
+    "match": "5/5",
+    "heard": "Suddenly, a little door opened."
+   },
+   {
+    "key": "door_p",
+    "speaker": "P",
+    "match": "5/5",
+    "heard": "Quick, there's room for everyone."
+   },
+   {
+    "key": "inside",
+    "speaker": "N",
+    "match": "14/14",
+    "heard": "One by one, they squeezed inside, warm and safe while the storm raged outside."
+   },
+   {
+    "key": "huddle",
+    "speaker": "N",
+    "match": "12/12",
+    "heard": "They huddled close, and for the first time they were all friends."
+   },
+   {
+    "key": "morning",
+    "speaker": "N",
+    "match": "15/15",
+    "heard": "The next morning, nobody laughed. They grabbed snow blocks and built a whole village together."
+   },
+   {
+    "key": "moral",
+    "speaker": "N",
+    "match": "15/15",
+    "heard": "Being prepared isn't silly and sharing what you made turns a house into a home."
+   }
+  ]
+ },
+ "stems": {
+  "r2": 0.9927,
+  "voice_db": -18.360290711810038,
+  "music_db": -25.127154627955733,
+  "sfx_db": -35.9316876142836,
+  "worst_voice_margin_db": 6.5
+ },
+ "fails": [],
+ "pass": true
+}
