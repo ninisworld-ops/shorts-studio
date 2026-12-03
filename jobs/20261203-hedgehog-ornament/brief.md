@@ -1,0 +1,12 @@
+# Bramble, the Pinecone Ornament (2026-12-03)
+- Candidates: (a) girl hangs a "pinecone" ornament that is really a lost hedgehog; (b) a lonely snowman's carrot nose keeps vanishing (thief = hungry bunny); (c) a mail-carrier owl delivers one letter too many. Picked (a): strongest mystery hook + visual reveal + holiday tie-in.
+- Logline: Maya hangs the "perfect pinecone" on her Christmas tree; cookies get nibbled and her mitten vanishes; at midnight the pinecone uncurls — it's a tiny lost hedgehog, and she lets him stay.
+- Hook (0-2 s): "Maya found the perfect pinecone for her Christmas tree." + title card "Her Pinecone… MOVED?!"
+- Archetype: mystery / "wait for the twist" reveal + kindness (rotated away from yesterday's laughed-at/underdog penguin).
+- Clues for rewatch value: nibbled cookies, missing mitten (he used it to stay warm).
+- Emotional peak: hedgehog shivering: "Please don't send me back into the cold!" → Maya: "You can stay with me."
+- Payoff/moral: "The best thing on her tree wasn't an ornament. It was a friend."
+- Season: first weeks of December, US families putting up Christmas trees.
+- Audience: kids & families → madeForKids = true (kid + animal hero, gentle mystery, simple words).
+- New vs history: hedgehog (new species), girl Maya (new design), cozy living-room + snowy yard (new), mystery archetype.
+- Trend note: Dec 2026 searches show hand-drawn cozy winter shorts and twist-reveal cartoon stories still leading; holiday season peak.

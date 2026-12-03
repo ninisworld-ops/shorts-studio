@@ -1,0 +1,140 @@
+{
+ "total": 48.92,
+ "lines": [
+  {
+   "scene": "yard",
+   "key": "yard",
+   "speaker": "N",
+   "text": "Maya found the perfect pinecone for her Christmas tree.",
+   "dur": 2.845,
+   "gap": 0.35,
+   "start": 0.35
+  },
+  {
+   "scene": "hang",
+   "key": "hang",
+   "speaker": "N",
+   "text": "She tied a red ribbon around it, and hung it up high.",
+   "dur": 2.85,
+   "gap": 0.25,
+   "start": 3.545
+  },
+  {
+   "scene": "hang",
+   "key": "hang_m",
+   "speaker": "M",
+   "text": "You're the prettiest one!",
+   "dur": 1.571,
+   "gap": 0.4,
+   "start": 6.645
+  },
+  {
+   "scene": "cookies",
+   "key": "cookies",
+   "speaker": "N",
+   "text": "But the next morning, the cookies on the table were covered in tiny bites.",
+   "dur": 3.871,
+   "gap": 0.35,
+   "start": 8.616
+  },
+  {
+   "scene": "mitten",
+   "key": "mitten",
+   "speaker": "N",
+   "text": "The morning after that, her fuzzy red mitten was gone!",
+   "dur": 2.91,
+   "gap": 0.25,
+   "start": 12.837
+  },
+  {
+   "scene": "mitten",
+   "key": "mitten_m",
+   "speaker": "M",
+   "text": "Who keeps doing this?",
+   "dur": 1.482,
+   "gap": 0.4,
+   "start": 15.997
+  },
+  {
+   "scene": "hide",
+   "key": "hide",
+   "speaker": "N",
+   "text": "So that night, Maya hid behind the couch, and waited.",
+   "dur": 2.949,
+   "gap": 0.4,
+   "start": 17.879
+  },
+  {
+   "scene": "move",
+   "key": "move",
+   "speaker": "N",
+   "text": "At midnight, something on the tree began to move.",
+   "dur": 2.689,
+   "gap": 0.35,
+   "start": 21.228
+  },
+  {
+   "scene": "uncurl",
+   "key": "uncurl",
+   "speaker": "N",
+   "text": "The pinecone wiggled, uncurled, and two tiny eyes blinked open.",
+   "dur": 4.042,
+   "gap": 0.4,
+   "start": 24.267
+  },
+  {
+   "scene": "reveal",
+   "key": "reveal",
+   "speaker": "N",
+   "text": "It wasn't a pinecone at all. It was a little hedgehog, lost in the snow, and shivering!",
+   "dur": 4.688,
+   "gap": 0.3,
+   "start": 28.709
+  },
+  {
+   "scene": "plead",
+   "key": "plead",
+   "speaker": "H",
+   "text": "Please don't send me back into the cold!",
+   "dur": 1.881,
+   "gap": 0.4,
+   "start": 33.697
+  },
+  {
+   "scene": "kneel",
+   "key": "kneel",
+   "speaker": "N",
+   "text": "Maya smiled, and gently held out her hand.",
+   "dur": 2.608,
+   "gap": 0.25,
+   "start": 35.978
+  },
+  {
+   "scene": "kneel",
+   "key": "kneel_m",
+   "speaker": "M",
+   "text": "You can stay with me.",
+   "dur": 1.439,
+   "gap": 0.4,
+   "start": 38.836
+  },
+  {
+   "scene": "hammock",
+   "key": "hammock",
+   "speaker": "N",
+   "text": "She turned her mitten into a cozy bed, and hung it on the tree.",
+   "dur": 3.276,
+   "gap": 0.4,
+   "start": 40.675
+  },
+  {
+   "scene": "moral",
+   "key": "moral",
+   "speaker": "N",
+   "text": "The best thing on her tree wasn't an ornament. It was a friend.",
+   "dur": 3.27,
+   "gap": 1.3,
+   "start": 44.351
+  }
+ ]
+}

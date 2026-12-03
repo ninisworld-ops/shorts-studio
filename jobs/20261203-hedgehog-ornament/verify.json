@@ -1,0 +1,120 @@
+{
+ "container": {
+  "video": {
+   "codec_name": "h264",
+   "codec_type": "video",
+   "width": 1080,
+   "height": 1920
+  },
+  "audio": "aac",
+  "duration": 48.92
+ },
+ "loudness": {
+  "lufs": -14.5,
+  "peak": -2.1
+ },
+ "narration": {
+  "word_match": 0.9796,
+  "lines": [
+   {
+    "key": "yard",
+    "speaker": "N",
+    "match": "8/9",
+    "heard": "Maya found the perfect pine cone for her Christmas tree."
+   },
+   {
+    "key": "hang",
+    "speaker": "N",
+    "match": "12/12",
+    "heard": "She tied a red ribbon around it and hung it up high."
+   },
+   {
+    "key": "hang_m",
+    "speaker": "M",
+    "match": "4/4",
+    "heard": "You're the prettiest one."
+   },
+   {
+    "key": "cookies",
+    "speaker": "N",
+    "match": "14/14",
+    "heard": "But the next morning, the cookies on the table were covered in tiny bites."
+   },
+   {
+    "key": "mitten",
+    "speaker": "N",
+    "match": "10/10",
+    "heard": "The morning after that, her fuzzy red mitten was gone."
+   },
+   {
+    "key": "mitten_m",
+    "speaker": "M",
+    "match": "4/4",
+    "heard": "who keeps doing this?"
+   },
+   {
+    "key": "hide",
+    "speaker": "N",
+    "match": "10/10",
+    "heard": "So that night, Maya hid behind the couch and waited."
+   },
+   {
+    "key": "move",
+    "speaker": "N",
+    "match": "9/9",
+    "heard": "At midnight, something on the tree began to move."
+   },
+   {
+    "key": "uncurl",
+    "speaker": "N",
+    "match": "9/10",
+    "heard": "The pine cone wiggled uncurled and two tiny eyes blinked open."
+   },
+   {
+    "key": "reveal",
+    "speaker": "N",
+    "match": "16/17",
+    "heard": "It wasn't a pine cone at all. It was a little hedgehog, lost in the snow and shivering."
+   },
+   {
+    "key": "plead",
+    "speaker": "H",
+    "match": "8/8",
+    "heard": "Please don't send me back into the cold."
+   },
+   {
+    "key": "kneel",
+    "speaker": "N",
+    "match": "8/8",
+    "heard": "Maya smiled and gently held out her hand."
+   },
+   {
+    "key": "kneel_m",
+    "speaker": "M",
+    "match": "5/5",
+    "heard": "You can stay with me."
+   },
+   {
+    "key": "hammock",
+    "speaker": "N",
+    "match": "14/14",
+    "heard": "She turned her mitten into a cozy bed and hung it on the tree."
+   },
+   {
+    "key": "moral",
+    "speaker": "N",
+    "match": "13/13",
+    "heard": "The best thing on her tree wasn't an ornament. It was a friend."
+   }
+  ]
+ },
+ "stems": {
+  "r2": 0.9948,
+  "voice_db": -18.183872409607385,
+  "music_db": -27.055050902265194,
+  "sfx_db": -37.831107167187874,
+  "worst_voice_margin_db": 7.5
+ },
+ "fails": [],
+ "pass": true
+}

@@ -17,5 +17,25 @@
    "lufs": -14.5,
    "worst_margin_db": 6.5
   }
+ },
+ {
+  "date": "2026-12-03",
+  "publish_et": "2026-12-03T16:00:00-05:00",
+  "title": "Her Christmas Pinecone Was Actually… ALIVE 😱",
+  "slug": "hedgehog-ornament",
+  "archetype": "mystery / wait-for-the-twist reveal + kindness",
+  "characters": "girl Maya (red sweater, hair puffs), tiny hedgehog Bramble who curls into a pinecone",
+  "setting": "snowy front yard, cozy living room with Christmas tree (day/night), tree-branch close-up",
+  "style": "storybook 2D, warm tree-light night lighting + bokeh",
+  "madeForKids": true,
+  "madeForKids_reason": "kid + animal heroes, gentle mystery, simple words, aimed at children",
+  "metricool_id": 452476752,
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8514617&openWithPostUuid=-4785351715243865218",
+  "verify": {
+   "word_match": 0.98,
+   "r2": 0.9948,
+   "lufs": -14.5,
+   "worst_margin_db": 7.5
+  }
  }
 ]

@@ -1,0 +1,22 @@
+{
+ "voices": {"N": "af_heart", "M": "af_nova", "H": "am_puck"},
+ "fx": {"M": "rubberband=pitch=1.19:formant=shifted:pitchq=quality", "H": "rubberband=pitch=1.3:formant=shifted:pitchq=quality"},
+ "max_total": 59.0,
+ "lines": [
+  {"scene": "yard", "key": "yard", "speaker": "N", "text": "Maya found the perfect pinecone for her Christmas tree.", "speed": 0.93, "gap": 0.35},
+  {"scene": "hang", "key": "hang", "speaker": "N", "text": "She tied a red ribbon around it, and hung it up high.", "speed": 0.97, "gap": 0.25},
+  {"scene": "hang", "key": "hang_m", "speaker": "M", "text": "You're the prettiest one!", "speed": 1.0, "gap": 0.4},
+  {"scene": "cookies", "key": "cookies", "speaker": "N", "text": "But the next morning, the cookies on the table were covered in tiny bites.", "speed": 0.97, "gap": 0.35},
+  {"scene": "mitten", "key": "mitten", "speaker": "N", "text": "The morning after that, her fuzzy red mitten was gone!", "speed": 0.95, "gap": 0.25},
+  {"scene": "mitten", "key": "mitten_m", "speaker": "M", "text": "Who keeps doing this?", "speed": 1.0, "gap": 0.4},
+  {"scene": "hide", "key": "hide", "speaker": "N", "text": "So that night, Maya hid behind the couch, and waited.", "speed": 0.93, "gap": 0.4},
+  {"scene": "move", "key": "move", "speaker": "N", "text": "At midnight, something on the tree began to move.", "speed": 0.88, "gap": 0.35},
+  {"scene": "uncurl", "key": "uncurl", "speaker": "N", "text": "The pinecone wiggled, uncurled, and two tiny eyes blinked open.", "speed": 0.93, "gap": 0.4},
+  {"scene": "reveal", "key": "reveal", "speaker": "N", "text": "It wasn't a pinecone at all. It was a little hedgehog, lost in the snow, and shivering!", "speed": 0.97, "gap": 0.3},
+  {"scene": "plead", "key": "plead", "speaker": "H", "text": "Please don't send me back into the cold!", "speed": 1.0, "gap": 0.4},
+  {"scene": "kneel", "key": "kneel", "speaker": "N", "text": "Maya smiled, and gently held out her hand.", "speed": 0.93, "gap": 0.25},
+  {"scene": "kneel", "key": "kneel_m", "speaker": "M", "text": "You can stay with me.", "speed": 0.95, "gap": 0.4},
+  {"scene": "hammock", "key": "hammock", "speaker": "N", "text": "She turned her mitten into a cozy bed, and hung it on the tree.", "speed": 0.95, "gap": 0.4},
+  {"scene": "moral", "key": "moral", "speaker": "N", "text": "The best thing on her tree wasn't an ornament. It was a friend.", "speed": 0.9, "gap": 1.3}
+ ]
+}
